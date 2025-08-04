@@ -1,0 +1,20 @@
+train: /content/drive/MyDrive/Facture/train
+val: /content/drive/MyDrive/Facture/val
+
+nc: 14  # Number of classes
+
+names:
+  - description
+  - qte
+  - price
+  - total
+  - remise
+  - invoice_number
+  - invoice_date
+  - partner_name
+  - partner_address
+  - amount_untaxed
+  - amount_tax
+  - amount_total
+  - currency
+  - terms

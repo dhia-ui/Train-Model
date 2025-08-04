@@ -1,0 +1,24 @@
+train: /content/drive/MyDrive/Facture/Facturesotunol/train
+val: /content/drive/MyDrive/Facture/Facturesotunol/val
+
+nc: 18  # Number of classes
+
+names:
+   invoice_number
+   invoice_date
+   partner_code
+   partner_name
+   partner_address
+   product_reference
+   product_description
+   qte
+   price
+   remise
+   price_net
+   total
+   tax
+   amount_untaxed
+   amount_tax
+   amount_total
+   currency
+   terms

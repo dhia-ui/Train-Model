@@ -1,0 +1,16 @@
+train: /content/drive/MyDrive/Facture/AutreFac/train
+val: /content/drive/MyDrive/Facture/AutreFac/val
+
+nc: 10
+
+names:
+  - cheque_number
+  - max_value
+  - terms
+  - partner_name
+  - account_holder
+  - start_date
+  - end_date
+  - signature
+  - qr_code
+  - bank_name

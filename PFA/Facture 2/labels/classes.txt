@@ -1,0 +1,14 @@
+description
+qte
+price
+total
+remise
+invoice_number
+invoice_date
+partner_name
+partner_address
+amount_untaxed
+amount_tax
+amount_total
+currency
+terms
